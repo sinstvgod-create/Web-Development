@@ -1,14 +1,25 @@
 API	Method	Body required?
+
 /api/auth/login	POST	Yes — email, password
+
 /api/profile	GET	No
+
 /api/plan/generate	POST	Depends on controller
+
 /api/plan/workout	GET	No
+
 /api/plan/diet	GET	No
+
 /api/plan/next	GET	No
+
 /api/workouts/log	POST	Yes — exerciseId, sets, reps, weight
+
 /api/workouts/history	GET	No
+
 /api/workouts/today	GET	No
+
 /api/exercises	GET	No
+
 /api/progress	Not confirmed	Depends on route definitions
 
 1. Generate personalized workout and diet plans
