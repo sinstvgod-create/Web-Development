@@ -6,6 +6,15 @@ OverloadFit is a full-stack fitness web application designed to help users manag
 
 The platform combines fitness assessments, workout generation, progressive overload tracking, and nutrition planning to help users follow a more structured and goal-oriented fitness routine.
 
+## Live Demo
+
+| Service | Deployment Link |
+|---|---|
+| **Frontend** | [OverloadFit — Live Application](https://overloadfit-frontend-v5fg.onrender.com) |
+| **Backend API** | [OverloadFit — Backend Server](https://overload-backend-bmgr.onrender.com) |
+
+**Deployed Application:** https://overloadfit-frontend-v5fg.onrender.com
+
 ## Key Features
 
 ### 1. User Authentication
@@ -228,7 +237,7 @@ MongoDB and Mongoose support the storage and retrieval of application data.
 - Improved nutrition personalization.
 - Additional workout templates and training splits.
 - Enhanced mobile responsiveness and accessibility.
-- Production deployment and automated testing.
+- Automated testing and further production optimization.
 
 ## Contributing
 
